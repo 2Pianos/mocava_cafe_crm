@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "897245546114",
+    "project_id": "caferya-1657d",
+    "storage_bucket": "caferya-1657d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897245546114:android:fdfddf3027adba4928569b",
+        "android_client_info": {
+          "package_name": "com.jahseh.caferya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQ-VCn1euMEQqQehDeEZkYvT1ceP-NBB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897245546114:android:c3eb6311d3a6fc3a28569b",
+        "android_client_info": {
+          "package_name": "com.jahseh.caferya_cafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQ-VCn1euMEQqQehDeEZkYvT1ceP-NBB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
